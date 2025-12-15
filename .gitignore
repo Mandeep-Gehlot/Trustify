@@ -1,21 +1,11 @@
-# ML models & tokenizers
+# Ignore trained ML models
+*.pkl
 fake_review_distilbert_model2/
 fake_review_distilbert_tokenizer2/
-*.pkl
 
-# Datasets
+# Ignore datasets
 *.csv
-*.xlsx
 
-# Jupyter notebooks
-*.ipynb
-
-# Python cache & env
+# Python cache
 __pycache__/
 *.pyc
-venv/
-.env/
-
-# OS files
-Thumbs.db
-.DS_Store
