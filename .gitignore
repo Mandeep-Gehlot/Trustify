@@ -1,0 +1,21 @@
+# ML models & tokenizers
+fake_review_distilbert_model2/
+fake_review_distilbert_tokenizer2/
+*.pkl
+
+# Datasets
+*.csv
+*.xlsx
+
+# Jupyter notebooks
+*.ipynb
+
+# Python cache & env
+__pycache__/
+*.pyc
+venv/
+.env/
+
+# OS files
+Thumbs.db
+.DS_Store
